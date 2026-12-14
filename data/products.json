@@ -1,0 +1,92 @@
+[
+  {
+    "id": "1",
+    "name": "iPhone 15",
+    "brand": "Apple",
+    "price": 399990,
+    "stock": 12,
+    "category": "smartphones",
+    "hasWarranty": true
+  },
+  {
+    "id": "2",
+    "name": "Galaxy S24",
+    "brand": "Samsung",
+    "price": 349990,
+    "stock": 8,
+    "category": "smartphones",
+    "hasWarranty": true
+  },
+  {
+    "id": "3",
+    "name": "MacBook Air 13 M3",
+    "brand": "Apple",
+    "price": 599990,
+    "stock": 5,
+    "category": "laptops",
+    "hasWarranty": true
+  },
+  {
+    "id": "4",
+    "name": "IdeaPad Slim 5",
+    "brand": "Lenovo",
+    "price": 329990,
+    "stock": 7,
+    "category": "laptops",
+    "hasWarranty": true
+  },
+  {
+    "id": "5",
+    "name": "WH-1000XM5",
+    "brand": "Sony",
+    "price": 169990,
+    "stock": 15,
+    "category": "headphones",
+    "hasWarranty": true
+  },
+  {
+    "id": "6",
+    "name": "AirPods Pro 2",
+    "brand": "Apple",
+    "price": 119990,
+    "stock": 0,
+    "category": "headphones",
+    "hasWarranty": true
+  },
+  {
+    "id": "7",
+    "name": "Bravia 55 X75",
+    "brand": "Sony",
+    "price": 299990,
+    "stock": 4,
+    "category": "tv",
+    "hasWarranty": true
+  },
+  {
+    "id": "8",
+    "name": "MX Master 3S",
+    "brand": "Logitech",
+    "price": 49990,
+    "stock": 23,
+    "category": "accessories",
+    "hasWarranty": false
+  },
+  {
+    "id": "78b3b5b3-2af6-4397-b55e-6963301a3882",
+    "name": "Pixel 9",
+    "brand": "Google",
+    "price": 379990,
+    "stock": 3,
+    "category": "smartphones",
+    "hasWarranty": false
+  },
+  {
+    "id": "815b1fbe-4b62-488c-9b49-88201b4307c1",
+    "name": "Redmi Note 13",
+    "brand": "Xiaomi",
+    "price": 99990,
+    "stock": 10,
+    "category": "smartphones",
+    "hasWarranty": true
+  }
+]

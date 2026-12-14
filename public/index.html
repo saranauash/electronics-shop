@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Electronics Shop Catalog</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <h1>Electronics Shop Catalog</h1>
+  <label>Category <select id="filter"><option value="">All</option></select></label>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>Name</th><th>Brand</th><th>Category</th><th>Price, ₸</th><th>Stock</th><th>Warranty</th></tr></thead>
+      <tbody id="list"></tbody>
+    </table>
+  </div>
+  <h2>Add a product</h2>
+  <form id="form">
+    <input name="name" placeholder="Name" aria-label="Name">
+    <input name="brand" placeholder="Brand" aria-label="Brand">
+    <input name="category" placeholder="Category" aria-label="Category">
+    <input name="price" type="number" step="any" placeholder="Price" aria-label="Price">
+    <input name="stock" type="number" placeholder="Stock" aria-label="Stock">
+    <label><input type="checkbox" name="hasWarranty" style="flex: none"> Warranty</label>
+    <button>Add product</button>
+  </form>
+  <p id="error" role="alert"></p>
+  <script src="/app.js"></script>
+</body>
+</html>
