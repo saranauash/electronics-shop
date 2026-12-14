@@ -1,5 +1,6 @@
 # Electronics Shop Catalog
 Team: Aisulu Amanzhol, Sara Nauash
+Group-SE_2506
 
 Run: npm start, then open http://localhost:3000(SE-2506)
 
